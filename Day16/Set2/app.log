@@ -1,0 +1,6 @@
+{"timestamp":"2026-10-14T09:01:00","level":"ERROR","service":"orders","response_ms":230}
+{"timestamp":"2026-10-14T09:12:00","level":"INFO","service":"users","response_ms":80}
+{"timestamp":"2026-10-14T09:40:00","level":"ERROR","service":"payments","response_ms":410}
+{"timestamp":"2026-10-14T10:05:00","level":"ERROR","service":"orders","response_ms":310}
+{"timestamp":"2026-10-14T10:22:00","level":"WARN","service":"users","response_ms":120}
+{"timestamp":"2026-10-14T11:10:00","level":"ERROR","service":"users","response_ms":500}
